@@ -56,6 +56,222 @@
       "feedUrl": null,
       "category": "general",
       "checkedAt": "2026-09-25T16:50:42.800Z"
+    },
+    "https://www.futureventures.ca": {
+      "origin": "https://www.futureventures.ca",
+      "title": "Future Ventures | Insights and Thought Leadership",
+      "feedUrl": "https://futureventures.vercel.app/feed/rss2",
+      "category": "general",
+      "checkedAt": "2026-10-28T14:00:58.995Z",
+      "included": true
+    },
+    "https://quartr.com": {
+      "origin": "https://quartr.com",
+      "title": "quartr.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:05.002Z",
+      "included": true
+    },
+    "https://allianceadvisorsir.com": {
+      "origin": "https://allianceadvisorsir.com",
+      "title": "Alliance Advisors Investor Relations",
+      "feedUrl": "https://allianceadvisorsir.com/feed/",
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:08.612Z",
+      "included": true
+    },
+    "https://www.corporatesolutions.euronext.com": {
+      "origin": "https://www.corporatesolutions.euronext.com",
+      "title": "Euronext Blog",
+      "feedUrl": "https://www.corporatesolutions.euronext.com/blog/rss.xml",
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:10.115Z",
+      "included": true
+    },
+    "https://www.pwc.com": {
+      "origin": "https://www.pwc.com",
+      "title": "www.pwc.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:11.591Z",
+      "included": true
+    },
+    "https://www.gateway-grp.com": {
+      "origin": "https://www.gateway-grp.com",
+      "title": "www.gateway-grp.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:14.014Z",
+      "included": true
+    },
+    "https://capeq.com": {
+      "origin": "https://capeq.com",
+      "title": "Insights",
+      "feedUrl": "https://capeq.com/insights/rss.xml",
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:18.434Z",
+      "included": true
+    },
+    "https://www.hyperbots.com": {
+      "origin": "https://www.hyperbots.com",
+      "title": "www.hyperbots.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:21.751Z",
+      "included": true
+    },
+    "https://www.nacdonline.org": {
+      "origin": "https://www.nacdonline.org",
+      "title": "www.nacdonline.org",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:24.805Z",
+      "included": true
+    },
+    "https://www.mckinsey.com": {
+      "origin": "https://www.mckinsey.com",
+      "title": "McKinsey Insights & Publications",
+      "feedUrl": "https://www.mckinsey.com/insights/rss",
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:25.962Z",
+      "included": true
+    },
+    "https://carlfinance.de": {
+      "origin": "https://carlfinance.de",
+      "title": "carlfinance.de",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:33.744Z",
+      "included": true
+    },
+    "https://www.bain.com": {
+      "origin": "https://www.bain.com",
+      "title": "www.bain.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:01:39.343Z",
+      "included": true
+    },
+    "https://www.linkedin.com": {
+      "origin": "https://www.linkedin.com",
+      "title": "www.linkedin.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-10-28T14:02:04.473Z",
+      "included": true
+    },
+    "https://gail.wharton.upenn.edu": {
+      "origin": "https://gail.wharton.upenn.edu",
+      "title": "Wharton Generative AI Labs",
+      "feedUrl": "https://gail.wharton.upenn.edu/feed/",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:21.804Z",
+      "included": true
+    },
+    "https://www.bcg.com": {
+      "origin": "https://www.bcg.com",
+      "title": "www.bcg.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:23.244Z",
+      "included": true
+    },
+    "https://www.igd.com": {
+      "origin": "https://www.igd.com",
+      "title": "www.igd.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:33.048Z",
+      "included": true
+    },
+    "https://business.columbia.edu": {
+      "origin": "https://business.columbia.edu",
+      "title": "business.columbia.edu",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:35.967Z",
+      "included": true
+    },
+    "https://www.ml6.eu": {
+      "origin": "https://www.ml6.eu",
+      "title": "Blog",
+      "feedUrl": "https://www.ml6.eu/en/blog/rss.xml",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:38.804Z",
+      "included": true
+    },
+    "https://www.hellorep.ai": {
+      "origin": "https://www.hellorep.ai",
+      "title": "www.hellorep.ai",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:40.360Z",
+      "included": true
+    },
+    "https://www.aciworldwide.com": {
+      "origin": "https://www.aciworldwide.com",
+      "title": "ACI Worldwide",
+      "feedUrl": "https://www.aciworldwide.com/feed",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:41.775Z",
+      "included": true
+    },
+    "https://www.futurecommerce.com": {
+      "origin": "https://www.futurecommerce.com",
+      "title": "Future Commerce Insiders",
+      "feedUrl": "https://www.futurecommerce.com/posts/rss.xml",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:43.193Z",
+      "included": true
+    },
+    "https://ide.mit.edu": {
+      "origin": "https://ide.mit.edu",
+      "title": "MIT Initiative on the Digital Economy",
+      "feedUrl": "https://ide.mit.edu/feed/",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:49.882Z",
+      "included": true
+    },
+    "https://kadence.com": {
+      "origin": "https://kadence.com",
+      "title": "Knowledge Hub",
+      "feedUrl": "https://kadence.com/knowledge/rss.xml",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:51.264Z",
+      "included": true
+    },
+    "https://www.weforum.org": {
+      "origin": "https://www.weforum.org",
+      "title": "www.weforum.org",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:56.019Z",
+      "included": true
+    },
+    "https://www.newsweek.com": {
+      "origin": "https://www.newsweek.com",
+      "title": "www.newsweek.com",
+      "feedUrl": null,
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:59.190Z",
+      "included": true
+    },
+    "https://constructor.com": {
+      "origin": "https://constructor.com",
+      "title": "Constructor Blog",
+      "feedUrl": "https://constructor.com/blog/rss.xml",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:31:59.959Z",
+      "included": true
+    },
+    "https://www.zdnet.com": {
+      "origin": "https://www.zdnet.com",
+      "title": "ZDNET",
+      "feedUrl": "https://www.zdnet.com/rss/all/",
+      "category": "general",
+      "checkedAt": "2026-11-27T07:32:38.418Z",
+      "included": true
     }
   }
 }
